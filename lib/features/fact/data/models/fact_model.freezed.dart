@@ -20,6 +20,7 @@ FactModel _$FactModelFromJson(Map<String, dynamic> json) {
 
 /// @nodoc
 mixin _$FactModel {
+  @JsonKey(name: 'fact')
   String get text => throw _privateConstructorUsedError;
 
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
@@ -33,7 +34,7 @@ abstract class $FactModelCopyWith<$Res> {
   factory $FactModelCopyWith(FactModel value, $Res Function(FactModel) then) =
       _$FactModelCopyWithImpl<$Res, FactModel>;
   @useResult
-  $Res call({String text});
+  $Res call({@JsonKey(name: 'fact') String text});
 }
 
 /// @nodoc
@@ -68,7 +69,7 @@ abstract class _$$FactModelImplCopyWith<$Res>
       __$$FactModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call({String text});
+  $Res call({@JsonKey(name: 'fact') String text});
 }
 
 /// @nodoc
@@ -96,12 +97,13 @@ class __$$FactModelImplCopyWithImpl<$Res>
 /// @nodoc
 @JsonSerializable()
 class _$FactModelImpl implements _FactModel {
-  const _$FactModelImpl({required this.text});
+  const _$FactModelImpl({@JsonKey(name: 'fact') required this.text});
 
   factory _$FactModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$FactModelImplFromJson(json);
 
   @override
+  @JsonKey(name: 'fact')
   final String text;
 
   @override
@@ -136,12 +138,14 @@ class _$FactModelImpl implements _FactModel {
 }
 
 abstract class _FactModel implements FactModel {
-  const factory _FactModel({required final String text}) = _$FactModelImpl;
+  const factory _FactModel(
+      {@JsonKey(name: 'fact') required final String text}) = _$FactModelImpl;
 
   factory _FactModel.fromJson(Map<String, dynamic> json) =
       _$FactModelImpl.fromJson;
 
   @override
+  @JsonKey(name: 'fact')
   String get text;
   @override
   @JsonKey(ignore: true)

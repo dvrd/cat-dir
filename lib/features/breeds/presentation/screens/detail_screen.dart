@@ -65,39 +65,12 @@ class _InfoSection extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          'About',
-          style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                fontWeight: FontWeight.bold,
-              ),
-        ),
-        const SizedBox(height: 8),
-        Text(breed.description),
-        const SizedBox(height: 16),
+        _InfoRow(label: 'Country', value: breed.country),
         _InfoRow(label: 'Origin', value: breed.origin),
-        if (breed.countryCode != null)
-          _InfoRow(label: 'Country', value: breed.countryCode!),
-        _InfoRow(label: 'Life Span', value: '${breed.lifeSpan} years'),
-        _InfoRow(label: 'Temperament', value: breed.temperament),
-        if (breed.coatLength != null)
-          _InfoRow(
-            label: 'Coat',
-            value: _coatDescription(breed.coatLength!),
-          ),
+        _InfoRow(label: 'Coat', value: breed.coat),
+        _InfoRow(label: 'Pattern', value: breed.pattern),
       ],
     );
-  }
-
-  String _coatDescription(int length) {
-    return switch (length) {
-      0 => 'Hairless',
-      1 => 'Short',
-      2 => 'Medium-Short',
-      3 => 'Medium',
-      4 => 'Medium-Long',
-      5 => 'Long',
-      _ => 'Unknown',
-    };
   }
 }
 

@@ -8,10 +8,10 @@ part of 'fact_model.dart';
 
 _$FactModelImpl _$$FactModelImplFromJson(Map<String, dynamic> json) =>
     _$FactModelImpl(
-      text: json['text'] as String,
+      text: json['fact'] as String,
     );
 
 Map<String, dynamic> _$$FactModelImplToJson(_$FactModelImpl instance) =>
     <String, dynamic>{
-      'text': instance.text,
+      'fact': instance.text,
     };

@@ -7,7 +7,7 @@ part 'fact_model.g.dart';
 @freezed
 class FactModel with _$FactModel {
   const factory FactModel({
-    required String text,
+    @JsonKey(name: 'fact') required String text,
   }) = _FactModel;
 
   factory FactModel.fromJson(Map<String, dynamic> json) => _$FactModelFromJson(json);

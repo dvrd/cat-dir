@@ -49,15 +49,15 @@ class BreedCard extends StatelessWidget {
                           ),
                     ),
                     const SizedBox(height: 4),
-                    if (breed.origin.isNotEmpty)
+                    if (breed.country.isNotEmpty)
                       Text(
-                        breed.origin,
+                        breed.country,
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
                     const SizedBox(height: 4),
                     Text(
-                      breed.temperament,
-                      maxLines: 2,
+                      breed.coat,
+                      maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                             color: Theme.of(context).colorScheme.outline,
