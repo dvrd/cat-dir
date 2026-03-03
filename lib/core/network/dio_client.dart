@@ -15,6 +15,7 @@ class DioClient {
         receiveTimeout: _receiveTimeout,
         headers: {
           'Content-Type': 'application/json',
+          'x-api-key': const String.fromEnvironment('CAT_API_KEY'),
         },
       ),
     );
