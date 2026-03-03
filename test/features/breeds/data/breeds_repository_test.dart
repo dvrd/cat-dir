@@ -19,14 +19,11 @@ void main() {
 
   final tBreedModels = [
     const BreedModel(
-      id: 'abys',
-      name: 'Abyssinian',
-      origin: 'Egypt',
-      description: 'Active and playful',
-      temperament: 'Active, Energetic',
-      lifeSpan: '14 - 15',
-      countryCode: 'EG',
-      coatLength: 1,
+      breed: 'Abyssinian',
+      country: 'Ethiopia',
+      origin: 'Natural/Standard',
+      coat: 'Short',
+      pattern: 'Ticked',
     ),
   ];
 
@@ -93,9 +90,8 @@ void main() {
     });
 
     test('returns cached data when available and network fails', () async {
-      const cachedJson = '[{"id":"abys","name":"Abyssinian","origin":"Egypt",'
-          '"description":"Active","temperament":"Active","life_span":"14 - 15",'
-          '"country_code":"EG","coat_length":1}]';
+      const cachedJson = '[{"breed":"Abyssinian","country":"Ethiopia",'
+          '"origin":"Natural/Standard","coat":"Short","pattern":"Ticked"}]';
       when(() => mockBox.get('breeds_page_0')).thenReturn(cachedJson);
       when(() => mockDataSource.getBreeds(page: 0, limit: 10)).thenThrow(
         DioException(

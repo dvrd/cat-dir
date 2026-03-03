@@ -12,20 +12,19 @@ class MockGetBreedsUseCase extends Mock implements GetBreedsUseCase {}
 const tBreed = Breed(
   id: 'abys',
   name: 'Abyssinian',
-  origin: 'Egypt',
-  description: 'Active and playful',
-  temperament: 'Active, Energetic',
-  lifeSpan: '14 - 15',
-  countryCode: 'EG',
+  country: 'Ethiopia',
+  origin: 'Natural/Standard',
+  coat: 'Short',
+  pattern: 'Ticked',
 );
 
 final tBreeds = List.generate(10, (i) => Breed(
   id: 'breed_$i',
   name: 'Breed $i',
+  country: 'Country',
   origin: 'Origin',
-  description: 'Desc',
-  temperament: 'Temp',
-  lifeSpan: '10',
+  coat: 'Short',
+  pattern: 'All',
 ));
 
 void main() {
